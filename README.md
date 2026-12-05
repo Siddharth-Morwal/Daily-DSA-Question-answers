@@ -287,6 +287,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0841-keys-and-rooms) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -329,6 +330,7 @@
 | [0207-course-schedule](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0207-course-schedule) |
 | [0310-minimum-height-trees](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0310-minimum-height-trees) |
 | [0785-is-graph-bipartite](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1462-course-schedule-iv](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1462-course-schedule-iv) |
@@ -385,6 +387,7 @@
 | [0494-target-sum](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0494-target-sum) |
 | [0526-beautiful-arrangement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0526-beautiful-arrangement) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0797-all-paths-from-source-to-target](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0797-all-paths-from-source-to-target) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Tree
 |  |
@@ -425,6 +428,7 @@
 | [0662-maximum-width-of-binary-tree](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0785-is-graph-bipartite) |
+| [0797-all-paths-from-source-to-target](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0841-keys-and-rooms) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1202-smallest-string-with-swaps) |
@@ -759,6 +763,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0207-course-schedule) |
+| [0797-all-paths-from-source-to-target](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0797-all-paths-from-source-to-target) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Monotonic Stack
 |  |
