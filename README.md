@@ -91,6 +91,7 @@
 | [2055-plates-between-candles](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2055-plates-between-candles) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
 | [2121-intervals-between-identical-elements](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2121-intervals-between-identical-elements) |
 | [2126-destroying-asteroids](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2126-destroying-asteroids) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -335,6 +336,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1462-course-schedule-iv](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1462-course-schedule-iv) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1971-find-if-path-exists-in-graph) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Shortest Path
 |  |
@@ -437,6 +439,7 @@
 | [1462-course-schedule-iv](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1462-course-schedule-iv) |
 | [1905-count-sub-islands](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1971-find-if-path-exists-in-graph) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
@@ -823,4 +826,16 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0785-is-graph-bipartite) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
