@@ -96,6 +96,7 @@
 | [2126-destroying-asteroids](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2126-destroying-asteroids) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2256-minimum-average-difference](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2301-match-substring-after-replacement) |
 | [2402-meeting-rooms-iii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2402-meeting-rooms-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2536-increment-submatrices-by-one](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2536-increment-submatrices-by-one) |
@@ -165,6 +166,7 @@
 | [2055-plates-between-candles](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2055-plates-between-candles) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2301-match-substring-after-replacement) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -190,6 +192,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2121-intervals-between-identical-elements](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2121-intervals-between-identical-elements) |
+| [2301-match-substring-after-replacement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2301-match-substring-after-replacement) |
 | [2402-meeting-rooms-iii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2402-meeting-rooms-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2615-sum-of-distances](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2615-sum-of-distances) |
@@ -843,4 +846,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
