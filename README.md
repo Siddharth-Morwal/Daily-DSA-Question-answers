@@ -121,6 +121,7 @@
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3312-sorted-gcd-pair-queries) |
 | [3355-zero-array-transformation-i](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3355-zero-array-transformation-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
@@ -390,6 +391,7 @@
 | [3212-count-submatrices-with-equal-frequency-of-x-and-y](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3212-count-submatrices-with-equal-frequency-of-x-and-y) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3312-sorted-gcd-pair-queries) |
 | [3355-zero-array-transformation-i](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3355-zero-array-transformation-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3904-smallest-stable-index-ii) |
 ## Backtracking
@@ -521,6 +523,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2320-count-number-of-ways-to-place-houses](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2320-count-number-of-ways-to-place-houses) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Sorting
 |  |
@@ -871,4 +874,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2301-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
