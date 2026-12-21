@@ -176,6 +176,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2055-plates-between-candles](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2055-plates-between-candles) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2301-match-substring-after-replacement) |
@@ -522,6 +523,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1872-stone-game-viii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1872-stone-game-viii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2320-count-number-of-ways-to-place-houses](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2320-count-number-of-ways-to-place-houses) |
