@@ -576,6 +576,7 @@
 | [0048-rotate-image](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0070-climbing-stairs) |
 | [0279-perfect-squares](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -886,4 +887,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
