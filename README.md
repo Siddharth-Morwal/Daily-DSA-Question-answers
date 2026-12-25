@@ -308,6 +308,7 @@
 | [0463-island-perimeter](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0542-01-matrix) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0797-all-paths-from-source-to-target) |
@@ -455,6 +456,7 @@
 | [0463-island-perimeter](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0463-island-perimeter) |
 | [0543-diameter-of-binary-tree](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0797-all-paths-from-source-to-target) |
@@ -581,6 +583,7 @@
 | [0441-arranging-coins](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1248-count-number-of-nice-subarrays) |
@@ -614,6 +617,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0287-find-the-duplicate-number) |
 | [0526-beautiful-arrangement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0526-beautiful-arrangement) |
+| [0672-bulb-switcher-ii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0672-bulb-switcher-ii) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1310-xor-queries-of-a-subarray) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1863-sum-of-all-subset-xor-totals) |
