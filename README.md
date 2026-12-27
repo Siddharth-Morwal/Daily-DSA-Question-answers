@@ -185,6 +185,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -269,6 +270,7 @@
 | [2402-meeting-rooms-iii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2402-meeting-rooms-iii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -601,6 +603,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
