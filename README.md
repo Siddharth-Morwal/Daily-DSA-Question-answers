@@ -124,6 +124,7 @@
 | [3312-sorted-gcd-pair-queries](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3312-sorted-gcd-pair-queries) |
 | [3355-zero-array-transformation-i](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3355-zero-array-transformation-i) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
@@ -366,6 +367,7 @@
 | [1971-find-if-path-exists-in-graph](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Shortest Path
 |  |
 | ------- |
@@ -533,6 +535,7 @@
 | [2320-count-number-of-ways-to-place-houses](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2320-count-number-of-ways-to-place-houses) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Sorting
 |  |
@@ -625,6 +628,7 @@
 | [1310-xor-queries-of-a-subarray](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1310-xor-queries-of-a-subarray) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
 |  |
@@ -687,6 +691,7 @@
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0526-beautiful-arrangement) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Queue
 |  |
 | ------- |
@@ -809,6 +814,7 @@
 | [0310-minimum-height-trees](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0310-minimum-height-trees) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1462-course-schedule-iv](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1462-course-schedule-iv) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
