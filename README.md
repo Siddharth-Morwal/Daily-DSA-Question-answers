@@ -368,6 +368,7 @@
 | [0990-satisfiability-of-equality-equations](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1462-course-schedule-iv](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1462-course-schedule-iv) |
+| [1791-find-center-of-star-graph](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/2097-valid-arrangement-of-pairs) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Siddharth-Morwal/Daily-DSA-Question-answers/tree/master/3286-find-a-safe-walk-through-a-grid) |
